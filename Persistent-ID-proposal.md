@@ -47,19 +47,19 @@ If not found locally,
 | Deleting a KO |
 |---|
 | First make sure it's unpublished |
-| If it's never been published
-– the ark: id is reserved and no one else will be relying on it, so
-– delete it at ezid
-– delete it in the K-grid. Bye-bye. |
-| If it has been published previously and you are not the owner
-– the ezid target URL is not you, and others may hold references or have copies, so,
-– delete the KO locally 
-– consider letting everyone who uses your copy the KO know it's gone (how?) |
-| If it has been published previously and you are the owner
-– the ezid target is you, but others may still hold references or have copies, so
-– mark it unavailable at ezid and add a note as to what happened
-– delete the KO locally
-– consider letting everyone who uses or has copied the KO know it's gone (how?) |
+| If it's never been published |
+| – the ark: id is reserved and no one else will be relying on it, so |
+| – delete it at ezid |
+| – delete it in the K-grid. Bye-bye. |
+| If it has been published previously and you are not the owner |
+| – the ezid target URL is not you, and others may hold references or have copies, so, |
+| – delete the KO locally |
+| – consider letting everyone who uses your copy the KO know it's gone (how?) |
+| If it has been published previously and you are the owner |
+| – the ezid target is you, but others may still hold references or have copies, so |
+| – mark it unavailable at ezid and add a note as to what happened |
+| – delete the KO locally |
+| – consider letting everyone who uses or has copied the KO know it's gone (how?) |
 
 
 Transferring ownership of a KO
