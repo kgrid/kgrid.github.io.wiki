@@ -110,9 +110,14 @@ This could be pretty straightforward to implement by just not providing a target
 * It might also mean that two (distributed) libraries could seem more like one? Have a trust relationship? Share collections and users? 
 * Not sure.
 
-There is probably a case to be made for centralizing not just persistent identifiers, but metadata 
+There is probably a case to be made for centralizing not just persistent identifiers, but *some* metadata 
 * at least in indexed form to aid in distributed discovery use cases
 * Again, not sure.
+
+There is probably a case to be made for using `ark:` ids as the internal identifier
+* for the root KO at least
+* then different libraries will have the same internal id for the same object
+* in some ways this makes them implementation-level backups, not just logical backups
 
 
 
