@@ -11,6 +11,8 @@ The Object Teller is a front end for the Fedora commons repositories used to sto
 
 # The problem
 
+(tl;dr — [the solution] (Persistent ID proposal))
+
 There may be multiple versions of a particular general bit of knowledge encapsulated in more than one KO, or a single KO with multiple versions, and they may be may be under different names and owners, either public and private, and in more than one instance of a K-grid repository.
 
 The Knowledge Grid is inherently distributed. Both the management and the use of KOs is carried out by a diverse set of authors, and clients, human and machine.
@@ -62,6 +64,8 @@ The ezid.cdlib.org API - http://ezid.cdlib.org/doc/apidoc.html
 Info about the noid python module and how to run it locally - http://www.cdlib.org/inside/diglib/ark/noid.pdf
 
 Java wrapper classes for talking to ezid or a local minter (for illustration purposes, not for copy/paste) - https://github.com/pulibrary/arkifier
+
+Command API for the {{Noid}} python implementation - http://search.cpan.org/dist/Noid/noid#COMMANDS_AND_MODES
 
 ---
 #### Notes
