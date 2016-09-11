@@ -18,27 +18,27 @@ Proposal for persistent (external) ID generation, management, and use in the kno
 | The create/update lifecycle |
 |---|
 | On creating a knowledge object |
-| – create the KO as private |
-| – create an ark: id, in the reserved state, via ezid |
-| – update the entry at ezid with the KO's local URL (establishes "ownership") |
+| > create the KO as private |
+| > create an ark: id, in the reserved state, via ezid |
+| > update the entry at ezid with the KO's local URL (establishes "ownership") |
 ||
 | On updates to the KO |
-| – update the local KO |
-| – KO should be private/unpublished, otherwise "republish" to the ezid entry with relevant metadata |
+| > update the local KO |
+| > KO should be private/unpublished, otherwise "republish" to the ezid entry with relevant metadata |
 
 
 | Publishing/unpublishing a KO |
 |---|
 | On publishing a KO (assuming you are the owner) |
-| – update the ezid entry with relevant metadata |
-| – update the ezid entry to public (updates n2t.org) |
-| – make the KO public in the local library |
+| > update the ezid entry with relevant metadata |
+| > update the ezid entry to public (updates n2t.org) |
+| > make the KO public in the local library |
 || 
 | On unpublishing a KO (assuming you are the owner) |
-| – this means the ezid target is you, but beware, others may hold references or have copies, so |
-| – mark it unavailable at ezid and add a note as to what happened |
-| – make the KO private in the local library |
-| – consider letting everyone who uses or has cloned the KO know it's gone (how?) |
+| > this means the ezid target is you, but beware, others may hold references or have copies, so |
+| > mark it unavailable at ezid and add a note as to what happened |
+| > make the KO private in the local library |
+| > consider letting everyone who uses or has cloned the KO know it's gone (how?) |
   
 > Note: there is far more to the publish workflow, this is just the basic id management portion 
   
@@ -47,8 +47,8 @@ Proposal for persistent (external) ID generation, management, and use in the kno
 | If found locally (using the ark: id) return the object
 |
 | If not found locally,
-| – either query n2t.org for a new URL (maybe in some other K-grid instance?) and try to get it
-| – or send them on the n2t.org and hope for the best!
+| > either query n2t.org for a new URL (maybe in some other K-grid instance?) and try to get it
+| > or send them on the n2t.org and hope for the best!
 
 
 | Deleting a KO |
