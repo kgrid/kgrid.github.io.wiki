@@ -27,7 +27,7 @@ The internal identifiers must be sufficient for implementing the use cases suppo
 
 ## External (entity/resource) identifiers
 
-For external ids, which must be unique across libraries, we have a choice of [natural (business) keys, or synthetic (surrogate) keys][1]. 
+For external ids, which must be unique across libraries, we have a choice of [natural (business) keys, or synthetic (surrogate) keys](#1). 
 
 An example of a platform that uses a global natural key is Maven, a repository for binary artifacts, primarily code. The backing repo, in Maven's case, is a simple file system, hierarchical, with conventions around the names of the nodes and the binaries (and associated metadata and variant files). Each artifact (along with it's associated metadata/variants files) is uniquely located using "coordinates" consisting of a group id, artifact id, and version.
 
