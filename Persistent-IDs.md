@@ -61,11 +61,14 @@ More about ezid accounts - http://ezid.cdlib.org/learn/id_basics
 
 The ezid.cdlib.org API - http://ezid.cdlib.org/doc/apidoc.html
 
+The ezid service operations: `mint`, `create`, `delete`, `get`(metadata), and `modify` ( metadata); compare with the `Noid` operations below - http://ezid.cdlib.org/doc/apidoc.html#operation-get-identifier-metadata
+
+Command API for the `Noid` python implementation: `mint`, `bind`, `get` (metadata); ~~`delete`~~ (there is no delete; you don't delete Chuck Norris, Chuck Norris deletes you!) - http://search.cpan.org/dist/Noid/noid#COMMANDS_AND_MODES
+
 Info about the noid python module and how to run it locally - http://www.cdlib.org/inside/diglib/ark/noid.pdf
 
-Java wrapper classes for talking to ezid or a local minter (for illustration purposes, not for copy/paste) - https://github.com/pulibrary/arkifier
 
-Command API for the `Noid` python implementation - http://search.cpan.org/dist/Noid/noid#COMMANDS_AND_MODES
+Java wrapper classes for talking to ezid or a local minter (for illustration purposes, not for copy/paste) - https://github.com/pulibrary/arkifier
 
 ---
 #### Notes
