@@ -117,7 +117,7 @@ If not found locally,
 – or send them on the n2t.org and hope for the best!
 
 
-<a name="f1"/>
+<a id="f1"/>
 Deleting a KO
 First make sure it's unpublished
 If it's never been published
