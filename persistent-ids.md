@@ -64,27 +64,28 @@ Info about the noid python module and how to run it locally - http://www.cdlib.o
 Java wrapper classes for talking to ezid or a local minter (for illustration purposes, not for copy/paste) - https://github.com/pulibrary/arkifier
 
 ---
-
+#### Notes
 <a name="f1"/>
 1: For example, I am represented in countless databases and repositories by one or more of my email addresses. On the other hand, some ask me to choose an id, which could be a random string for all the system cares. My email is then associated with the entity identified by that random string. The difference is that if my email changes the system can simply update it, rather than having to change the underlying key which has been used throughout the system in ways that complicate the update. IS my email permanent and unique? Is my SSN? Is my thumbprint? My DNA? Or are those attributes of the real me, which might as well be identified as 06HR$jkj&%ghi007... just call me "007" for short.
 
 
 ---
 
-Persistent ID proposal
-Summary
+## Persistent ID proposal
+
+### Summary
+
 Proposal for persistent (external) ID generation, management, and use in the knowledge grid, and updates to the knowledge object model in fedora, and the knowledge object model and API in Object Teller front-end, to accommodate.
 
-
-
-The basics
-Use ark: ids
-Use ezid.cdlib.org to mint ids
-Use fedora internal ids for knowledge objects/containers
-Use n2t.net as the root name mapping authority (resolver) so that n2t.net/ark:/... redirects to a KO in a K-grid instance
-Every K-grid instance is an NMA, too, that knows how to map ark: ids to it's own KOs
-Only one library can "own" an object (the creating library, but can transfer ownership within/between libraries). That's the local URL set as target at ezid.
-Changing and (re)publishing an existing KO probably requires at least a version change, and may require a new ark: id. More will be revealed.
+| The basics |
+|---|
+| Use ark: ids |
+| Use ezid.cdlib.org to mint ids |
+| Use fedora internal ids for knowledge objects/containers |
+| Use n2t.net as the root name mapping authority (resolver) so that n2t.net/ark:/... redirects to a KO in a K-grid instance |
+| Every K-grid instance is an NMA, too, that knows how to map ark: ids to it's own KOs |
+| Only one library can "own" an object (the creating library, but can transfer ownership within/between libraries). That's the local URL set as target at ezid. |
+| Changing and (re)publishing an existing KO probably requires at least a version change, and may require a new ark: id. More will be revealed. |
 
 
 The create/update lifecycle
