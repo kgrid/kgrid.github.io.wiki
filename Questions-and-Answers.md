@@ -50,7 +50,7 @@ The name mapping (from the previous question) is an infrastructure service suppo
 
 **Answer:** Settle down. The point is...
 
-*Every service should accept and use the persistent `ark:` id*, at a minimum. Some services, for testing, particular back-end client interactions, infrastructure services like backups, etc. *might* expose internal ids for use. Furthermore, nothing *prevents* a service from using the persistent `ark:` id for its internal identifier. One could imagine a caching or resolution service using a simple key-value store with the supplied `ark:` ids as the primary key for quick look up. 
+***Every service should accept and use the persistent `ark:` id***, at a minimum. Some services, for testing, particular back-end client interactions, infrastructure services like backups, etc. *might* expose internal ids for use. Furthermore, nothing *prevents* a service from using the persistent `ark:` id for its internal identifier. One could imagine a caching or resolution service using a simple key-value store with the supplied `ark:` ids as the primary key for quick look up. 
 
 
 #### Question: Wait a minute...if every installation of the K-grid/Object Teller platform has to be a name mapping doohickey, and `ark:` ids cover the *whole wide world of KOs*, but different repositories have different KOs in them, aren't there going to a lot of "Object Not Found" errors?
