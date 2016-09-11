@@ -75,4 +75,4 @@ Proposal for persistent (external) ID generation, management, and use in the kno
 Transferring ownership of a KO
 Update the ezid entry with a new target URL (updates n2t.org)
 
-Here are some examples and [Questions and Answers].
+Here are some examples and [questions and answers](Questions and Answers).
