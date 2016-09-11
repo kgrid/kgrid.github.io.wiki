@@ -105,6 +105,6 @@ This workflow maps pretty well to how we've been thinking of the Object Teller a
 
 #### Question: Versioning?
 
-**Answer:** Brevity is the soul of wit—I'll assume you mean, "What is the relationship between the publishing lifecycle and versioning of a KO, especially once it is in use in the wild.
+**Answer:** Brevity is the soul of wit—I'll assume you mean, "What is the relationship between the publishing lifecycle and versioning of a KO, especially once it is in use in the wild."
 
-Here's the deal: [TBD]
+Good question....
