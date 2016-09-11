@@ -96,7 +96,7 @@ http://dlhs.med.umich.edu/object-teller/ko/ark:/234543/789098
 ----
 ## Some possible extensions (don't worry about these now)
 
-We might need to have one library (or library service more correctly) that can act as a central `ark:` id minter once there are multiple, distributed libraries. It's not super clear how to handle a library owned by another organization getting {ark:` ids from `ezid` and attaching them to KOs. 
+We might need to have one library (or library service more correctly) that can act as a central `ark:` id minter once there are multiple, distributed libraries. It's not super clear how to handle a library owned by another organization getting `ark:` ids from `ezid` and attaching them to KOs. 
 * If they are their own name assigning authority and use the same `ezid` minting process, it should work pretty much seamlessly.
 * if they use their own minter but are willing to create/register the `ark:` id with `ezid` (which will push it to `n2t.org`) I think that'll work too. Which leads us to the next point:
 
