@@ -16,6 +16,7 @@ Proposal for persistent (external) ID generation, management, and use in the kno
 
 
 | The create/update lifecycle |
+|---|
 | On creating a knowledge object |
 | – create the KO as private |
 | – create an ark: id, in the reserved state, via ezid |
@@ -38,12 +39,13 @@ Proposal for persistent (external) ID generation, management, and use in the kno
 | – mark it unavailable at ezid and add a note as to what happened |
 | – make the KO private in the local library |
 | – consider letting everyone who uses or has cloned the KO know it's gone (how?) |
-
+  
 > Note: there is far more to the publish workflow, this is just the basic id management portion 
-
+  
 | Fetching a KO
+|---
 | If found locally (using the ark: id) return the object
-||
+|
 | If not found locally,
 | – either query n2t.org for a new URL (maybe in some other K-grid instance?) and try to get it
 | – or send them on the n2t.org and hope for the best!
@@ -54,8 +56,7 @@ Proposal for persistent (external) ID generation, management, and use in the kno
 | First make sure it's unpublished|
 ||
 | If it's never been published |
-||
-|  the ark: id is reserved and no one else will be relying on it, so |
+| > the ark: id is reserved and no one else will be relying on it, so |
 | > delete it at ezid |
 | > delete it in the K-grid. Bye-bye. |
 ||
