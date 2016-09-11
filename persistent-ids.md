@@ -27,7 +27,7 @@ The internal identifiers must be sufficient for implementing the use cases suppo
 
 ## External (entity/resource) identifiers
 
-For external ids, which must be unique across libraries, we have a choice of [natural (business) keys, or synthetic (surrogate) keys][foo]. 
+For external ids, which must be unique across libraries, we have a choice of [natural (business) keys, or synthetic (surrogate) keys](#f1). 
 
 An example of a platform that uses a global natural key is Maven, a repository for binary artifacts, primarily code. The backing repo, in Maven's case, is a simple file system, hierarchical, with conventions around the names of the nodes and the binaries (and associated metadata and variant files). Each artifact (along with it's associated metadata/variants files) is uniquely located using "coordinates" consisting of a group id, artifact id, and version.
 
@@ -63,9 +63,7 @@ Info about the noid python module and how to run it locally - http://www.cdlib.o
 
 Java wrapper classes for talking to ezid or a local minter (for illustration purposes, not for copy/paste) - https://github.com/pulibrary/arkifier
 
-[foo]: http://www.google.com
-
-For example, I am represented in countless databases and repositories by one or more of my email addresses. On the other hand, some ask me to choose an id, which could be a random string for all the system cares. My email is then associated with the entity identified by that random string. The difference is that if my email changes the system can simply update it, rather than having to change the underlying key which has been used throughout the system in ways that complicate the update. IS my email permanent and unique? Is my SSN? Is my thumbprint? My DNA? Or are those attributes of the real me, which might as well be identified as 06HR$jkj&%ghi007... just call me "007" for short.
+<a name="f1"/>1: For example, I am represented in countless databases and repositories by one or more of my email addresses. On the other hand, some ask me to choose an id, which could be a random string for all the system cares. My email is then associated with the entity identified by that random string. The difference is that if my email changes the system can simply update it, rather than having to change the underlying key which has been used throughout the system in ways that complicate the update. IS my email permanent and unique? Is my SSN? Is my thumbprint? My DNA? Or are those attributes of the real me, which might as well be identified as 06HR$jkj&%ghi007... just call me "007" for short.
 
 
 
