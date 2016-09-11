@@ -63,7 +63,7 @@ Info about the noid python module and how to run it locally - http://www.cdlib.o
 
 Java wrapper classes for talking to ezid or a local minter (for illustration purposes, not for copy/paste) - https://github.com/pulibrary/arkifier
 
-<a name="f1"/>1: For example, I am represented in countless databases and repositories by one or more of my email addresses. On the other hand, some ask me to choose an id, which could be a random string for all the system cares. My email is then associated with the entity identified by that random string. The difference is that if my email changes the system can simply update it, rather than having to change the underlying key which has been used throughout the system in ways that complicate the update. IS my email permanent and unique? Is my SSN? Is my thumbprint? My DNA? Or are those attributes of the real me, which might as well be identified as 06HR$jkj&%ghi007... just call me "007" for short.
+<a name="f1">1</a>: For example, I am represented in countless databases and repositories by one or more of my email addresses. On the other hand, some ask me to choose an id, which could be a random string for all the system cares. My email is then associated with the entity identified by that random string. The difference is that if my email changes the system can simply update it, rather than having to change the underlying key which has been used throughout the system in ways that complicate the update. IS my email permanent and unique? Is my SSN? Is my thumbprint? My DNA? Or are those attributes of the real me, which might as well be identified as 06HR$jkj&%ghi007... just call me "007" for short.
 
 
 
