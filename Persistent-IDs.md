@@ -65,7 +65,7 @@ Info about the noid python module and how to run it locally - http://www.cdlib.o
 
 Java wrapper classes for talking to ezid or a local minter (for illustration purposes, not for copy/paste) - https://github.com/pulibrary/arkifier
 
-Command API for the {{Noid}} python implementation - http://search.cpan.org/dist/Noid/noid#COMMANDS_AND_MODES
+Command API for the `Noid` python implementation - http://search.cpan.org/dist/Noid/noid#COMMANDS_AND_MODES
 
 ---
 #### Notes
