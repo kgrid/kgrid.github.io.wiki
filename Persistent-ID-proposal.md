@@ -4,7 +4,7 @@
 
 Proposal for persistent (external) ID generation, management, and use in the knowledge grid, and updates to the knowledge object model in fedora, and the knowledge object model and API in Object Teller front-end, to accommodate.
 
-Here are some examples and [questions and answers](Questions and Answers).
+Here is a discussion in [question and answer](Questions and Answers) format.
 
 | The basics |
 |---|
