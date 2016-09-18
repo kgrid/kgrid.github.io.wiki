@@ -31,7 +31,7 @@ An External Application is a class of Client Applications that have NO capabilit
 
 
 ## Ideas (assertions-to-be-tested) and confusions (open-ended questions) about a conceptual model involving the concepts above
-###Ideas
+### Ideas
 1. More components need to be specified to bring about a supporting infrastructure spanning from knowledge representation to message communication within the Learning Cycle framework
 ### Confusions
 1: If the P-Component is for Knowledge Object access, registration, and notification, should it be called the A-Component for Access?
