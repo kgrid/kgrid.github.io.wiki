@@ -12,8 +12,8 @@ A Learning Cycle is a framework for an empirical method of continuous, routine l
 A Grid is an interconnected set of 2 or more libraries. We envision a Grid of libraries that connects organizations with a desire to share knowledge openly for the purpose of improving human health. 
 ### Library
 A Library is an actual instance of our K-component architecture running in software at a specifiable location. 
-### Shelf
-A Shelf is an actual instance of our yet-to-be-developed Shelf architecture running in software at a specifiable location. 
+### HomeShelf
+A HomeShelf is an actual instance of our yet-to-be-developed HomeShelf architecture running in software at a specifiable location. 
 ### Collection
 A Collection is a group of objects stored or held in a Library or in a Shelf. 
 ### Knowledge Object
@@ -23,7 +23,9 @@ A Payload is a binary file containing some executable, machine-interpretable sof
 ### ObjectTeller
 ObjectTeller is an application targeted at supporting users who wish to manage a Library.
 ### Client application
-A client application is any application that uses actual K-Component, P-Component, or Shelf architectures running in software to do something. 
+A Client Application is any application that uses actual K-Component, P-Component, or HomeShelf architectures running in software to do something. Therefore, ObjectTeller is a client. Sometimes we use this term to refer to applications that are not ObjectTeller however that usage does not reflect its precise meaning. 
+### Knowledge Consuming application
+A 
 
 
 ## Ideas about a conceptual model 
