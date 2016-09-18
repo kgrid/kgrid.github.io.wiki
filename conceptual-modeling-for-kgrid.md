@@ -9,7 +9,7 @@ A Learning Cycle is a framework for an empirical method of continuous, routine l
 ### K-Component
 The K-Component, named after the K in Knowledge,  is an architectural component to support people who do the work of completing Learning Cycles. Specifically, the K-Component provides Knowledge Object management and discovery capabilities on top of a storage mechanism for machine-interpretable, encoded knowledge. 
 ### P-Component
-The P-Component, named after the P in Practice, is an architectural component to support people who do the work of completing Learning Cycles. Specifically, the P-Component provides Knoweldge Object access, registration, and notification on top of a storage mechanism for machine-interpretable, encoded knowledge. 
+The P-Component, named after the P in Practice, is an architectural component to support people who do the work of completing Learning Cycles. Specifically, the P-Component provides Knowledge Object access, registration, and notification on top of a storage mechanism for machine-interpretable, encoded knowledge. 
 ### Grid
 A Grid is an interconnected set of 2 or more libraries. We envision a Grid of libraries that connects organizations with a desire to share knowledge openly for the purpose of improving human health. 
 ### Library
@@ -32,5 +32,6 @@ An External Application is a class of Client Applications that have NO capabilit
 
 ## Ideas (assertions-to-be-tested) and confusions (open-ended questions) about a conceptual model involving the concepts above
 ###Ideas
+1. More components need to be specified to bring about a supporting infrastructure spanning from knowledge representation to message communication within the Learning Cycle framework
 ### Confusions
 1: If the P-Component is for Knowledge Object access, registration, and notification, should it be called the A-Component for Access?
