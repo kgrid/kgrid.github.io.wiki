@@ -1,7 +1,7 @@
 ## Why do we need a conceptual model?
 The Knowledge Grid (KGRID) is a complex system with many components and potential components. We have used and will continue to use a variety of metaphors to describe the KGRID. Perhaps the most consistent metaphor we have applied so far is the metaphor of a physical Library. However, we have also relied on infrastructure metaphors (bridges and highways, the telephone system, the electrical power grid, cold storage, water reservoirs and distribution pipes, etc.) An evolving conceptual model that can help us simultaneously and continuously confirm/reconfirm and challenge/refute the validity of these metaphors as they apply to the KGRID could help us communicate as a team and share our work with others.  
 
-## The main concepts we are dealing with all the time are these
+## The main concepts we are dealing with all the time are these . . . 
 ### Learning Health System
 A Learning Health System is a health system that (i) makes all consenting consumers' health data avaialble to study and learn from, (ii) makes best practice knowledge immediately available to support decisions, (iii) demonstrates continuous improvement through ongoing learning, (iv) does i, ii, and iii in ways that are both routine and economical using infrastructures suited to its purpose, and (v) nurtures and develops a culture of learning to sustain and grow itself. 
 ### Learning Cycle
