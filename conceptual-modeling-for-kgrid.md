@@ -24,8 +24,8 @@ A Payload is a binary file containing some executable, machine-interpretable sof
 ObjectTeller is an application targeted at supporting users who wish to manage a Library.
 ### Client application
 A Client Application is any application that uses actual K-Component, P-Component, or HomeShelf architectures running in software to do something. Therefore, ObjectTeller is a client. Sometimes we use this term to refer to applications that are not ObjectTeller however that usage does not reflect its precise meaning. 
-### Knowledge Consuming application
-A 
+### External application
+An External Application is an application with no capabilities to control Library or HomeShelf management functions. External Applications can only interact with a Library of HomeShelf through exposed APIs unrelated to controlling a Library of HomeShelf.
 
 
 ## Ideas about a conceptual model 
