@@ -7,8 +7,9 @@ A Learning Health System is a health system that (i) makes all consenting consum
 ### Learning Cycle
 A Learning Cycle is a framework for an empirical method of continuous, routine learning. The Learning Cycle framework focuses attention on a Problem of Interest. A person or persons Decides to Study a Problem of Interest to them. The framework lays out a series of steps once a Decision to Study has been taken. First, data are collected. Next, data are aggregated. Data are then Analyzed. Interpretation of results follows. The reason to interpret results is to see whether anything has been learned. If something has been learned then knowledge representation is the next step. Once knowledge is represented it is then stored somewhere. Next, knowledge on hand is used to generate individualized, tailored messages to inform specific decisions being faced by one or more people. Once messages are generated they are communicated. Messages are then received and acted on. Finally, the actions taken on the messages are discerned and become the source of new data. The cycle can then be repeated again by collecting those new data. 
 ### K-Component
-The K-Component, named after the K in Knowledge,  is an architectural component to support people who do the work of completing Learning Cycles. Specifically, the K-Component provides a storage mechanism for machine-interpretable, encoded knowledge. 
+The K-Component, named after the K in Knowledge,  is an architectural component to support people who do the work of completing Learning Cycles. Specifically, the K-Component provides Knowledge Object management and discovery capabilities on top of a storage mechanism for machine-interpretable, encoded knowledge. 
 ### P-Component
+The P-Component, named after the P in Practice, is an architectural component to support people who do the work of completing Learning Cycles. Specifically, the P-Component provides Knoweldge Object access, registration, and notification on top of a storage mechanism for machine-interpretable, encoded knowledge. 
 ### Grid
 A Grid is an interconnected set of 2 or more libraries. We envision a Grid of libraries that connects organizations with a desire to share knowledge openly for the purpose of improving human health. 
 ### Library
@@ -29,4 +30,7 @@ A Client Application is any application that uses actual K-Component, P-Componen
 An External Application is a class of Client Applications that have NO capabilities to control Library or HomeShelf management functions. External Applications can only interact with a Library of HomeShelf through exposed APIs that enable capabilities unrelated to managing a Library of HomeShelf. External Applications may consume and interact with Knowledge Objects held in a Library or a HomeShelf. 
 
 
-## Ideas about a conceptual model 
+## Ideas (assertions-to-be-tested) and confusions (open-ended questions) about a conceptual model involving the concepts above
+###Ideas
+### Confusions
+1: If the P-Component is for Knowledge Object access, registration, and notification, should it be called the A-Component for Access?
