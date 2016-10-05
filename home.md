@@ -8,4 +8,4 @@
 
 [Icon Array] (icon array risk score visualization tool)
 
-[Implementation Questions] (things we want to know to be able to implement kgrid)
+[Implementation Questions] (things we need to know to be able to implement kgrid)
