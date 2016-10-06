@@ -8,9 +8,9 @@ import requests
 import re
 
 def makeListOfRxCUIs(t):
-    regex = r'<rxcui>(.+?)</rxcui>'
-    listMade = re.findall(regex,t)
-    return listMade
+regex = r'<rxcui>(.+?)</rxcui>'
+listMade = re.findall(regex,t)
+return listMade
 
 def lookupDrugsFromRxCUIs (l):
     for drugcui in l:
