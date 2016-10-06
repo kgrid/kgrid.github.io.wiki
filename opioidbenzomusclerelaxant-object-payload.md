@@ -1,4 +1,6 @@
-This page is to show a simple "screening/filtering" type of payload for a knowledge object. It raises some issues about keeping objects up-to-date.
+### A simple "screening/filtering" type of payload for a knowledge object. 
+
+It raises some issues about keeping objects up-to-date.
 
 ### The Code in Pre-Payload, Uncommented Form
 
