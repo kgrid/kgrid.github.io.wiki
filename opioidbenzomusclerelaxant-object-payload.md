@@ -2,7 +2,7 @@
 
 ### A simple "screening/filtering" type of payload for a knowledge object. 
 
-# It raises some issues about keeping objects up-to-date.
+# About keeping objects up-to-date.
 
 #### Question: Where should a screening object get the data for it's "screens" from?
 In this case, we want to screen for all drugs in 3 different drug classes. Over time the members of these 3 different drug classes change. How can we make it so that the object always has the most up-to-date lists of the drugs in those three classes?
@@ -10,12 +10,12 @@ In this case, we want to screen for all drugs in 3 different drug classes. Over 
 #### Question: When code in an object payload calls on an external service, what is our responsibility regarding "passing thru" errors that are returned by that webservice?
 In this case, the RxNORM APIs are used to support the screening procedure. This is not absolutely necessary because the codes needed to do the screening could be hard-coded into the payload.  However, we may not want to prevent objects from making external calls. So how do we think about handling error responses in that case?
 
-# It raises some issues about how much to report as a computed response.
+# About how much to report as a computed response.
 
 #### Question: Should the output compact and specific-to-purpose (e.g., Opioid=Y, Benzodiazepine=N,Muscle Relaxant=Y) OR should the output be more verbose, e.g., listing which drugs were found in each of the categories, OR should the user be able to specify compact or verbose output as a choice?
 In the example, only the compact output is shown.
 
-# It raises some issues about dependencies and making code libraries and packages available.
+# About dependencies and making code libraries and packages available.
 
 #### Question: How should we work towards helping to ensure that execution stacks for language in particular codes encompass the necessary code libraries or packages to run the code in an object payload?
 Here the 'requests' library for Python had to be loaded on my machine for this code to run.
