@@ -10,6 +10,12 @@ In this case, we want to screen for all drugs in 3 different drug classes. Over 
 #### Question: When code in an object payload calls on an external service, what is our responsibility regarding "passing thru" errors that are returned by that webservice?
 In this case, the RxNORM APIs are used to support the screening procedure. This is not absolutely necessary because the codes needed to do the screening could be hard-coded into the payload.  However, we may not want to prevent objects from making external calls. So how do we think about handling error responses in that case?
 
+It raises some issues about how much to report as a computed response.
+
+#### Question: Should the output compact and specific-to-purpose (e.g., Opioid=Y, Benzodiazepine=N,Muscle Relaxant=Y) OR should the output be more verbose, e.g., listing which drugs were found in each of the categories, OR should the user be able to specify compact or verbose output as a choice?
+
+
+
 ### The Code in Pre-Payload, Uncommented Form
 
 import requests
