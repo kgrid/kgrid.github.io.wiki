@@ -17,12 +17,19 @@ def makeListOfRxCUIs(t):
       return listMade
 
 def lookupDrugsFromRxCUIs (l):
+
     for drugcui in l:
+
         print str(drugcui)
+
         urlNeeded = 'https://rxnav.nlm.nih.gov/REST/rxcui/' + str(drugcui) + '/related?tty=IN'
+
         drugInfo = requests.get(urlNeeded)
+
         regex = r'<name>(.+?)</name>'
+
         drugName = re.findall(regex,str(drugInfo.text))
+
         print str(drugName)
 
 def opioidCheck(n):   # Check if an RxCUI indiccates an opioid
