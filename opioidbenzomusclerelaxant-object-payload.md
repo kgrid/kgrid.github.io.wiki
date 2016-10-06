@@ -15,7 +15,10 @@ In this case, the RxNORM APIs are used to support the screening procedure. This 
 #### Question: Should the output compact and specific-to-purpose (e.g., Opioid=Y, Benzodiazepine=N,Muscle Relaxant=Y) OR should the output be more verbose, e.g., listing which drugs were found in each of the categories, OR should the user be able to specify compact or verbose output as a choice?
 In the example, only the compact output is shown.
 
+# It raises some issues about dependencies and making code libraries and packages available.
 
+#### Question: How should we work towards helping to ensure that execution stacks for language in particular codes encompass the necessary code libraries or packages to run the code in an object payload?
+Here the 'requests' library for Python had to be loaded on my machine for this code to run.
 
 # The Code in Pre-Payload, Uncommented Form
 
