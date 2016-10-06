@@ -13,6 +13,7 @@ In this case, the RxNORM APIs are used to support the screening procedure. This 
 # It raises some issues about how much to report as a computed response.
 
 #### Question: Should the output compact and specific-to-purpose (e.g., Opioid=Y, Benzodiazepine=N,Muscle Relaxant=Y) OR should the output be more verbose, e.g., listing which drugs were found in each of the categories, OR should the user be able to specify compact or verbose output as a choice?
+In the example, only the compact output is shown.
 
 
 
