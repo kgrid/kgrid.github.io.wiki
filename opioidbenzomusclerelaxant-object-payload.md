@@ -3,6 +3,10 @@
 It raises some issues about keeping objects up-to-date.
 
 #### Question: Where should a screening object get the data for it's "screens" from?
+In this case, we want to screen for all drugs in 3 different drug classes. Over time the members of these 3 different drug classes change. How can we make it so that the object always has the most up-to-date lists of the drugs in those three classes?
+
+#### Question: When code in an object payload calls on an external service, what is our responsibility regarding "passing thru" errors that are returned by that webservice?
+In this case, the RxNORM APIs are used to support the screening procedure. This is not absolutely necessary because the codes needed to do the screening could be hard-coded into the payload.  However, we may not want to prevent objects from making external calls. So how do we think about handling error responses in that case?
 
 ### The Code in Pre-Payload, Uncommented Form
 
