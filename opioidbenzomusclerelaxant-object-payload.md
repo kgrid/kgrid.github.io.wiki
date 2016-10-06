@@ -2,6 +2,8 @@
 
 It raises some issues about keeping objects up-to-date.
 
+#### Question: Where should a screening object get the data for it's "screens" from?
+
 ### The Code in Pre-Payload, Uncommented Form
 
 import requests
