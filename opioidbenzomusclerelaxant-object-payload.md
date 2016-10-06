@@ -18,7 +18,7 @@ In the example, only the compact output is shown.
 
 # About dependencies and making code libraries and packages available.
 
-#### Question: How should we work towards helping to ensure that execution stacks for language in particular codes encompass the necessary code libraries or packages to run the code in an object payload?
+#### Question: How should we work towards helping to ensure that execution stacks for particular computer languages encompass the necessary code libraries or packages to run the code in an object payload?
 Here the 'requests' library for Python had to be loaded on my machine for this code to run.
 
 # About not knowing in advance how many 'data points' will be in the input
