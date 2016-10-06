@@ -20,6 +20,11 @@ In the example, only the compact output is shown.
 #### Question: How should we work towards helping to ensure that execution stacks for language in particular codes encompass the necessary code libraries or packages to run the code in an object payload?
 Here the 'requests' library for Python had to be loaded on my machine for this code to run.
 
+# About not knowing in advance how many 'data points' will be in the input
+
+#### Question: What mechanism in code is needed to handle cases where we have varying amounts of input to an object?
+In this case, assuming the input is a list of codes describing the medications on a medication list, then the length of that list will vary according to the medical record from which this list of codes is taken. 
+
 # The Code in Pre-Payload, Uncommented Form
 
 import requests
