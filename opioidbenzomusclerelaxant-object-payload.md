@@ -1,4 +1,5 @@
 # Opioid-Benzodiazepine-Muscle Relaxant Screening Object
+This object is intended to be used to "screen" lists of medications to find cases where medications from two or three different therapeutic categories - opioids, benzodiazepines, and muscle relaxants - are being used in combination. In those cases the risk of respiratory depression, which is potentially fatal, can be high.
 
 ### A simple "screening/filtering" type of payload for a knowledge object. 
 
