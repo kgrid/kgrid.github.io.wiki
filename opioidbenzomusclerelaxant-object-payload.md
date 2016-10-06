@@ -1,9 +1,6 @@
 This page is to show a simple "screening/filtering" type of payload for a knowledge object. It raises some issues about keeping objects up-to-date.
 
-### The Code in Pre-Payload Form
-
-# Code to screen a medication list expressed in RXNORM RxCUIs for a variety of opioid and non-opioid medications
-# Objective:  Identify regimens where the risk of harm from respiratory depression is real
+### The Code in Pre-Payload, Uncommented Form
 
 import requests
 import re
@@ -39,10 +36,6 @@ def muscleRelaxantCheck(n): # Check if an RxCUI indicates a muscle relaxant
         return True
     else:
         return False
-
-# execution sequence begins here
-
-#def scanForRespiratoryDepressionMeds(info):
 
 opioidGrab = requests.get('https://rxnav.nlm.nih.gov/REST/rxclass/classMembers?classId=N0000175690&relaSource=FDASPL&rela=has_EPC')
 #print(opioidGrab.status_code)
