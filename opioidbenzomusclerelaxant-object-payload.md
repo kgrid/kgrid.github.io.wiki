@@ -5,12 +5,16 @@ It raises some issues about keeping objects up-to-date.
 ### The Code in Pre-Payload, Uncommented Form
 
 import requests
+
 import re
 
 def makeListOfRxCUIs(t):
-regex = r'<rxcui>(.+?)</rxcui>'
-listMade = re.findall(regex,t)
-return listMade
+
+      regex = r'<rxcui>(.+?)</rxcui>'
+
+      listMade = re.findall(regex,t)
+
+      return listMade
 
 def lookupDrugsFromRxCUIs (l):
     for drugcui in l:
