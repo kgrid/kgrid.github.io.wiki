@@ -33,15 +33,23 @@ def lookupDrugsFromRxCUIs (l):
         print str(drugName)
 
 def opioidCheck(n):   # Check if an RxCUI indiccates an opioid
+
     if n in opioidList:
+
         return True
+
     else:
+
         return False
 
 def benzodiazepineCheck(n): # Check if an RxCUI indicates a benzodiazepine
+
     if n in benzodiazepineList:
+
         return True
+
     else:
+
         return False
 
 def muscleRelaxantCheck(n): # Check if an RxCUI indicates a muscle relaxant
