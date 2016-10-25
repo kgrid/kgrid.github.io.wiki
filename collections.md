@@ -9,9 +9,9 @@ An organizing principle is an attribute shared by two or more things that is use
 
 ## Examples
 
-1. A collection of songs performed by Frank Sinatra.  [identifer: song name; organizing principle:  sung_by_Frank_Sinatra]
-2. A collection of news stories published in the Los Angeles Times on the same day, 10/23/16. [identifer: article title; organizing principles:  1. published_in_Los_Angeles_Times, 2. published_on_October_23_2016.
-3. A collection of knowledge objects with the same owner, Kevin Johnson. [identifer: first and last name of a person; organizing principle: owned_by_Kevin_Johnson]
+1. A collection of songs performed by Frank Sinatra.  [identifier: song name; organizing principle:  sung_by_Frank_Sinatra]
+2. A collection of news stories published in the Los Angeles Times on the same day, 10/23/16. [identifier: article title; organizing principles:  1. published_in_Los_Angeles_Times, 2. published_on_October_23_2016.]
+3. A collection of knowledge objects with the same owner, Kevin Johnson. [identifier: first and last name of a person; organizing principle: owned_by_Kevin_Johnson]
 
 ## What a Collection is NOT
 
