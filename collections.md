@@ -1,7 +1,7 @@
 # What is a Collection?
 A collection is a list of two or more identifiers for things associated with one or more organizing principles. 
 
-#What is an 'identifier for a thing'?
+# What is an 'identifier for a thing'?
 An identifier for a thing is a name, phrase, string, code, or other signal that can be used to recognize and select that thing in particular from all a set of all things.
 
 # What is an 'organizing principle'?
