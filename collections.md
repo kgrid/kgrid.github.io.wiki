@@ -16,7 +16,9 @@ An organizing principle is an attribute shared by two or more things that is use
 ## What a Collection is NOT
 
 • A Collection is NOT a knowledge object. A knowledge object may contain a Collection.
+
 • A Collection is NOT any group of things but instead is a list of identifiers for things. (What gets "collected" are identifiers.)
+
 • A Collection is NOT necessarily comprehensive. A Collection can contain some items associated with one or more organizing principles or all items associated with one or more organizing principles but does NOT HAVE TO include all items associated with one ore more organizing principles.
 
 
