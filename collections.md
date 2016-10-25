@@ -2,7 +2,7 @@
 A collection is a list of two or more identifiers for things associated with one or more organizing principles. 
 
 # What is an 'identifier for a thing'?
-An identifier for a thing is a name, phrase, string, code, or other signal that can be used to recognize and select that thing in particular from all a set of all things.
+An identifier for a thing is a name, phrase, string, code, or other signal that can be used to recognize and select that thing in particular from a set of all things.
 
 # What is an 'organizing principle'?
 An organizing principle is an attribute shared by two or more things that is used for the purpose of aggregating those things into a collection.
