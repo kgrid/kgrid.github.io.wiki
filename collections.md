@@ -16,7 +16,7 @@ An identifier for a thing is a name, phrase, string, code, or other signal that 
 2. A collection of news stories identified by title published in the Los Angeles Times on the same day, 10/23/16. [identifier: article title; organizing principles:  1. published_in_Los_Angeles_Times, 2. published_on_October_23_2016.]
 3. A collection of knowledge objects identified by ARK ID with the same owner, Kevin Johnson. [identifier: first and last name of a person; organizing principle: owned_by_Kevin_Johnson]
 
-# We are particularly interested in Collections of Knowledge Objects.
+### We are particularly interested in Collections of Knowledge Objects.
 
 ## What a Collection is NOT
 
