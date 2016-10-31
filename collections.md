@@ -18,7 +18,7 @@ An identifier for a thing is a name, phrase, string, code, or other signal that 
 
 ## What a Collection is NOT
 
-• A Collection is NOT a knowledge object. 
+• A Collection is NOT a knowledge object.  (Do we believe this?)
 
 • Because identifiers are things, by definition a Collection COULD BE a list of identifiers, IF the identifiers themselves are the two or more things of interest associated with one or more organizing principles. However, a Collection of identifiers is often of much less interest than a Collection of other things that the identifiers identify. More often, identifiers are used to MINIMALLY DESCRIBE a Collection. In other words, identifiers are used for descriptive purposes and are not the things of interest in many cases. For example, a Collection of knowledge objects can be MINIMALLY DESCRIBED by a list of identifiers. 
 
