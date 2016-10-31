@@ -5,7 +5,7 @@ A Collection is a group of two or more things associated with one or more organi
 An organizing principle is an attribute shared by two or more things that is used for the purpose of aggregating those things into a Collection.
 
 # How is a Collection defined and minimally described?
-A collection is defined and minimally DESCRIBED BY a **list** of two or more identifiers for things in the Collection. The most compact description of a Collection is a list of the things in it. In order to list the things in a Collection, each thing must have a unique identifier.
+A collection is defined and minimally DESCRIBED BY a **list** of two or more identifiers for things that comprise the Collection. The most compact description of a Collection is a list of the things in it. In order to list the things in a Collection, each thing must have a unique identifier.
 
 # What is an 'identifier for a thing'?
 An identifier for a thing is a name, phrase, string, code, or other signal that can be used to recognize and select that thing in particular from a set of all things.
