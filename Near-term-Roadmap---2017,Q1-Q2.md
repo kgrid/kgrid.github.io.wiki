@@ -16,4 +16,9 @@
 
 - Finalize `shelf` API and operation - save/fetch more metadata, fix refresh, handle transience/load use cases in non-persistent environments.
 
+## Open Sourcing the Platform
 
+### Goals
+- Web presence in line with similar large-scale, public projects
+- Release management and product lifecycle in place
+- Information management strategic/tactical in place (roles, tools, etc.)
