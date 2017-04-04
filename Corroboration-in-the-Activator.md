@@ -1,4 +1,3 @@
-## Corroboration in the Knowledge Grid
 
 ### What do we mean by corroboration?
 
