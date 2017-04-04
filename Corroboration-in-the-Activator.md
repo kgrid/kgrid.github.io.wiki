@@ -7,16 +7,16 @@
 ### Corroborating knowledge in the Library
 
 1. **Am I who I say I am?**  
-   - **ark ids**/versions/dates
+   - ***ark ids***/versions/dates
    - checksums/signing
    - provenance/chaining of evidence
    - discoverability
    - test suites
 
 2. **What knowledge do I contain?**
-   - **citation of sources** (for content)
-   - **open source code** (or at least accessible)
-   - documentation, designs, guidance, etc.
+   - ***citation of sources*** (for content)
+   - ***open source code*** (or at least accessible)
+   - linkage to documentation, designs, guidance, etc.
    - test suites
 
 3. **Am I any good?**
@@ -25,6 +25,7 @@
    - **citation of sources** (for reputation)
    - publication (KOs are peer review-able)
    - linkage to standards/authorities
+   - linkage to documentation, designs, guidance, etc.
    - test suites
 
 In the Library we are implementing the supporting metadata and operations to support this view of corroboratio. (The Library also handles other aspects of knowledge management, esp. around discovery and lifecycle.)
@@ -36,7 +37,7 @@ Which are the important bits on the ***knowledge activation*** side of things?
 1. **Am I who I say I am?**  
    - **ark ids**/versions/dates
    - checksums/signing
-   - discoverability
+   - provenance/chaining of evidence
    - test suites (e.g. verification on installation)
 
 3. **What knowledge do I contain?** (prior from the point of view of ***knowledge activation***)
@@ -44,11 +45,11 @@ Which are the important bits on the ***knowledge activation*** side of things?
 3. **Am I any good?** (prior from the point of view of ***knowledge activation***)
 
 4. **Am I used correctly? Are my answers valid?**
-   - **response/knowledge object corroboration** (metadata/provenance, from knowledge object -> response)
-   - **request/response corroboration** (tracking ids, timestamps, from request -> response)
-   - Activator identification/verification
+   - ***knowledge object/response corroboration*** (sufficient KO metadata; knowledge object metadata -> response)
+   - request/response corroboration (tracking ids, timestamps; request metadata -> response)
+   - activator corroboration (identification/verification, metadata; activator metadata -> response)
    - quality of service (per object, and for the Activator itself)
-      - **logging of operations**
+      - ***logging of operations***
       - monitoring/tracking errors
       - operational reports/measures like response distribution, traffic
       - periodic/continual self-testing
