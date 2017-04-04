@@ -35,7 +35,7 @@ In the Library we are implementing the supporting metadata and operations to sup
 Which are the important bits on the ***knowledge activation*** side of things? 
 
 1. **Am I who I say I am?**  
-   - **ark ids**/versions/dates
+   - ***ark ids***/versions/dates
    - checksums/signing
    - provenance/chaining of evidence
    - test suites (e.g. verification on installation)
@@ -45,8 +45,8 @@ Which are the important bits on the ***knowledge activation*** side of things?
 3. **Am I any good?** (prior from the point of view of ***knowledge activation***)
 
 4. **Am I used correctly? Are my answers valid?**
-   - ***knowledge object/response corroboration*** (sufficient KO metadata; knowledge object metadata -> response)
-   - request/response corroboration (tracking ids, timestamps; request metadata -> response)
+   - ***knowledge object/response corroboration*** (sufficient KO metadata; KO metadata -> response)
+   - request/response corroboration (tracking ids, authentication, timestamps; request metadata -> response)
    - activator corroboration (identification/verification, metadata; activator metadata -> response)
    - quality of service (per object, and for the Activator itself)
       - ***logging of operations***
