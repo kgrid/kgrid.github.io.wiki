@@ -19,7 +19,7 @@
    - test suites
 
 3. **Am I any good?**
-   - **organizational ownership**
+   - **organizational and individual ownership**
    - evidence of adoption/use
    - **citation of sources** (for reputation)
    - publication (KOs are peer review-able)
