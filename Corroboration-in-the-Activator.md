@@ -42,9 +42,10 @@ Which are the important bits on the ***knowledge activation*** side of things?
 3. **Am I any good?** (prior from the point of view of ***knowledge activation***)
 
 4. **Am I used correctly? Is this response valid?**
-   - **response/knowledge object corroboration** (metadata/provenance from the knowledge object added to response)
-   - **request/response tracking** (message corroboration; tracking ids, timestamps from request -> response)
-   - quality of service 
+   - **response/knowledge object corroboration** (metadata/provenance, from knowledge object -> response)
+   - **request/response corroboration** (tracking ids, timestamps, from request -> response)
+   - Activator identification/verification
+   - quality of service (per object, and for the Activator itself)
       - **logging of operations**
       - monitoring/tracking errors
       - operational measures like response distribution, traffic over time
