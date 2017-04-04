@@ -1,4 +1,5 @@
 See [[Persistent ID proposal]]
+
 ---
 
 #### Question: Archival Resource Key (ARK) or Document Object Identifier (DOI)?
