@@ -9,7 +9,7 @@
    - ***ark ids***/versions/dates
    - checksums/signing
    - provenance/chaining of evidence
-   - discoverability
+   - discoverability (or more generally [FAIR](https://www.force11.org/group/fairgroup/fairprinciples)
    - test suites
 
 2. **What knowledge do I contain?**
