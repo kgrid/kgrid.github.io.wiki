@@ -9,14 +9,14 @@
    - ***ark ids***/versions/dates
    - checksums/signing
    - provenance/chaining of evidence
-   - discoverability (or more generally [FAIR](https://www.force11.org/group/fairgroup/fairprinciples)
-   - test suites
+   - discoverability (or more generally [FAIR](https://www.force11.org/group/fairgroup/fairprinciples) priniples in play.)
+   - test/verification suites
 
 2. **What knowledge do I contain?**
    - ***citation of sources*** (for content)
    - ***open source code*** (or at least accessible)
    - linkage to documentation, designs, guidance, etc.
-   - test suites
+   - test/verification suites
 
 3. **Am I any good?**
    - **organizational and individual ownership**
@@ -25,7 +25,7 @@
    - publication (KOs are peer review-able)
    - linkage to standards/authorities
    - linkage to documentation, designs, guidance, etc.
-   - test suites
+   - test/verification suites
 
 In the Library we are implementing the supporting metadata and operations to support this view of corroboratio. (The Library also handles other aspects of knowledge management, esp. around discovery and lifecycle.)
 
