@@ -2,7 +2,7 @@
 
 ### What do we mean by corroboration?
 
-> Merriam-Webster — transitive verb: to support with evidence or authority;  make more certain
+> Corroborate — transitive verb: to support with evidence or authority;  make more certain (Merriam-Webster)
 
 ### Corroborating knowledge in the Library
 
@@ -16,6 +16,7 @@
 2. **What knowledge do I contain?**
    - citation of sources (for content)
    - open source (or at least accessible) code 
+   - Documentation, designs, guidance, etc.
    - test suites
 
 3. **Am I any good?**
@@ -23,6 +24,7 @@
    - evidence of adoption/use
    - citation of sources (for reputation)
    - publication/peer review-able
+   - adherence to or endorsement by standards/authorities
    - test suites
 
 In the Library we are implementing the supporting metadata and operations to support this view of corroboratio. (The Library also handles other aspects of knowledge management, esp. around discovery and lifecycle.)
@@ -35,13 +37,13 @@ Which are the important bits on the ***knowledge activation*** side of things?
    - **ark ids**/versions/dates
    - checksums/signing
    - discoverability
-   - test suites (verification on installation)
+   - test suites (e.g. verification on installation)
 
 3. **What knowledge do I contain?** (prior from the point of view of ***knowledge activation***)
 
 3. **Am I any good?** (prior from the point of view of ***knowledge activation***)
 
-4. **Am I used correctly? Is this response valid?**
+4. **Am I used correctly? Is are my answers valid?**
    - **response/knowledge object corroboration** (metadata/provenance, from knowledge object -> response)
    - **request/response corroboration** (tracking ids, timestamps, from request -> response)
    - Activator identification/verification
