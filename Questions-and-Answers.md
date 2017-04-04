@@ -1,7 +1,5 @@
-*Back to [Persistent ID proposal](Persistent ID proposal)*
-
+See [[Persistent ID proposal]]
 ---
-[[_TOC_]]
 
 #### Question: Archival Resource Key (ARK) or Document Object Identifier (DOI)?
 
