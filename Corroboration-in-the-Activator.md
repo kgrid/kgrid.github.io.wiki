@@ -7,24 +7,24 @@
 ### Corroborating knowledge in the Library
 
 1. **Am I who I say I am?**  
-   - ark ids/versions/dates
+   - **ark ids**/versions/dates
    - checksums/signing
    - provenance/chaining of evidence
    - discoverability
    - test suites
 
 2. **What knowledge do I contain?**
-   - citation of sources (for content)
-   - open source (or at least accessible) code 
-   - Documentation, designs, guidance, etc.
+   - **citation of sources** (for content)
+   - **open source code** (or at least accessible)
+   - documentation, designs, guidance, etc.
    - test suites
 
 3. **Am I any good?**
-   - organizational ownership
+   - **organizational ownership**
    - evidence of adoption/use
-   - citation of sources (for reputation)
-   - publication/peer review-able
-   - adherence to or endorsement by standards/authorities
+   - **citation of sources** (for reputation)
+   - publication (KOs are peer review-able)
+   - linkage to standards/authorities
    - test suites
 
 In the Library we are implementing the supporting metadata and operations to support this view of corroboratio. (The Library also handles other aspects of knowledge management, esp. around discovery and lifecycle.)
@@ -43,14 +43,14 @@ Which are the important bits on the ***knowledge activation*** side of things?
 
 3. **Am I any good?** (prior from the point of view of ***knowledge activation***)
 
-4. **Am I used correctly? Is are my answers valid?**
+4. **Am I used correctly? Are my answers valid?**
    - **response/knowledge object corroboration** (metadata/provenance, from knowledge object -> response)
    - **request/response corroboration** (tracking ids, timestamps, from request -> response)
    - Activator identification/verification
    - quality of service (per object, and for the Activator itself)
       - **logging of operations**
       - monitoring/tracking errors
-      - operational measures like response distribution, traffic over time
+      - operational reports/measures like response distribution, traffic
       - periodic/continual self-testing
 
 In the Activator(s) we are implementing the supporting metadata and features to support this view of operational corroboration. 
