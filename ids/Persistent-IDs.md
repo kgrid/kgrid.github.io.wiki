@@ -1,6 +1,8 @@
-![publishing flows] (img/knowledge-object-publishing.png)
+![publishing flows](../img/knowledge-object-publishing.png)
 
 # The Object Teller and the Fedora repository
+
+
 
 The Object Teller is a front end for the Fedora commons repositories used to store Knowledge Objects (KOs) as part of the Knowledge Grid (K-grid). The Object Teller application is responsible for:
 
