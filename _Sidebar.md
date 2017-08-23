@@ -1,3 +1,3 @@
-### Sidebar
+### Useful starting points
 
 [[Kgrid Components]]
