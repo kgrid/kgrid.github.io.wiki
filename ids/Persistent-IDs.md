@@ -1,4 +1,4 @@
-![publishing flows](../img/knowledge-object-publishing.png)
+![publishing flows](img/knowledge-object-publishing.png)
 
 # The Object Teller and the Fedora repository
 
