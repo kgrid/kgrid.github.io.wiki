@@ -1,6 +1,9 @@
 == Kgrid components
 
 * Models
+** K-model - implement new conceptual model
++
+Rewrite Shelf service/API to handle fcrepo container+metadata and file system (file+json)
 
 * Library and Publisher
 
