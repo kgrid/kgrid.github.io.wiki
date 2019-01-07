@@ -1,5 +1,5 @@
 * [Circle-CI](Circle-CI)
-* **Environments**
+* **KGrid Instances**
   * [Integration (Heroku)](integration) 
   * [Test (Hippo) ](test)
   * [Sandbox (Monkey)](sandbox)
