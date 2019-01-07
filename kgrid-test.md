@@ -4,3 +4,5 @@ o access the service administrative dashboard at [My Services & Subscriptions](h
 Server Name: kgrid-test.miserver.it.umich.edu
 
 Assigned IP Address: 141.211.217.205
+
+Further details can be founds at [kgrid-test](https://github.com/kgrid/kgrid-config/wiki/kgrid-test)
