@@ -6,7 +6,7 @@ The goal of the Integration environment is to combine and validate the work of t
 ### Deployment
 We use heroku-maven-plugin. The circle ci job for activator and library uses the maven heroku:deploy goal to deploy the application to heroku.
 
-NOTE Each deployment to heroku erases the existing shelf. Each deployment rebuilds the shelf using github released objects.
+*NOTE* Each deployment to heroku erases the existing shelf. Each deployment rebuilds the shelf using github released objects.
 
 ### Useful Links
 https://www.callicoder.com/deploy-host-spring-boot-apps-on-heroku/
