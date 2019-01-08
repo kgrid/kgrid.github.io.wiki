@@ -3,6 +3,7 @@
   * [Pivotol](https://www.pivotaltracker.com/projects/2172861)
   * [Slack](https://kgrid-team.slack.com)
   * [Circle-CI](Circle-CI)
+  * [Docker](docker)
 * **KGrid Instances**
   * [Integration (Heroku)](integration) 
   * [Test (Hippo) ](test)
