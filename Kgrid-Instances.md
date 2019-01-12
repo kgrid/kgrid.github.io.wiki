@@ -25,3 +25,12 @@ and they can use for acceptance testing purposes.
 
 
 Further details of the Test (Hippo) instance can be found at [Sandbox (Monkey)](https://github.com/kgrid/kgrid.github.io/wiki/sandbox)
+
+#### Reference
+The goal of the Reference environment is to showcase KGrid application framework and Knowledge Objects.
+
+* [Library](https://library.kgrid.org/)
+* [Activator](https://activator.kgrid.org/)
+
+
+Further details of the Test (Hippo) instance can be found at [Reference)](https://github.com/kgrid/kgrid.github.io/wiki/Reference)
