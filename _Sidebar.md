@@ -5,7 +5,7 @@
   * [Circle-CI](Circle-CI)
   * [Docker](docker)
 * **KGrid Instances**
-  * [Overview](KGrid Instances)
+  * [Overview](kgrid-instances)
   * [Integration (Heroku)](integration) 
   * [Test (Hippo) ](test)
   * [Sandbox (Monkey)](sandbox)
