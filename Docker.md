@@ -1,4 +1,4 @@
-KGrid utilizes Docker to create instances of KGrid.  
+KGrid utilizes Docker to create instances of KGrid.  Further details of the KGrid setup can be found at [KGrid Docker](https://github.com/kgrid/kgrid-config/wiki/docker)
 
 ## KGrid Docker
 * [KGrid Docker Hub](https://hub.docker.com/u/kgrid)
