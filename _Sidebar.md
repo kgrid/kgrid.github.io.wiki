@@ -4,6 +4,7 @@
   * [Slack](https://kgrid-team.slack.com)
   * [Circle-CI](Circle-CI)
   * [Docker](docker)
+  * [OSS Repos](OSS-Repos) 
 * **KGrid Instances**
   * [Overview](kgrid-instances)
   * [Integration (Heroku)](integration) 
