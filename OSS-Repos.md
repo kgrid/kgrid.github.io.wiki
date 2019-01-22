@@ -6,4 +6,4 @@
 * Repository group that contains snapshots and releases https://oss.sonatype.org/content/groups/public/org/kgrid/
 
 # Maven Central
-After you successfully release (CircleCi Job completes), the component will be published to Central repo, typically within 10 minutes, beware updates search.maven.org can take up to two hours.
+After you successfully release (CircleCi Job completes), the component will be published to [Central repo](https://repo.maven.apache.org/maven2/org/kgrid/), typically within 10 minutes, beware updates search.maven.org can take up to two hours.
