@@ -1,0 +1,6 @@
+# Accessing Repositories
+* Nexus Repository Manager https://oss.sonatype.org
+* Repository URL for snapshot deployment and download access https://oss.sonatype.org/content/repositories/snapshots/org/kgrid/
+* Repository URL for release deployment, no download access! https://oss.sonatype.org/service/local/staging/deploy/maven2/
+* Repository URL for release download access, this repository is synced to the Central Repository, direct deployment to this repository is NOT possible https://oss.sonatype.org/content/repositories/releases/org/kgrid/
+* Repository group that contains snapshots and releases https://oss.sonatype.org/content/groups/public/org/kgrid/
