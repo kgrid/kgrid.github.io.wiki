@@ -6,7 +6,7 @@ The KGrid Team has refactored the existing Knowledge Objects developed in the KG
 - Install the latest [KGrid Library](http://kgrid.org/kgrid-library/)
 - Install the latest [KGrid Activator]()
 - Install the latest release of the Knowledge Object collection you are using
- - [CPIC Collection]()
- - [Opioid Collection]()
+  - [CPIC Collection]()
+  - [Opioid Collection]()
 
 
