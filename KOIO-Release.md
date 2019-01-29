@@ -3,10 +3,10 @@ The KOIO Release changes the structure of Knowledge Grid objects and thus requir
 
 The KGrid Team has refactored the existing Knowledge Objects developed in the KGrid Lab.  We have updated the demonstration clients to interact with these new KOIO defined KOs and KGrid Platform components.
 
-Install the latest [KGrid Library](http://kgrid.org/kgrid-library/)
-Install the latest [KGrid Activator]()
-Install the latest release of the Knowledge Object collection you are using
-- CPIC Collection
-- Opioid Collection
+- Install the latest [KGrid Library](http://kgrid.org/kgrid-library/)
+- Install the latest [KGrid Activator]()
+- Install the latest release of the Knowledge Object collection you are using
+ - [CPIC Collection]()
+ - [Opioid Collection]()
 
 
