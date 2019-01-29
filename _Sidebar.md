@@ -12,3 +12,5 @@
   * [Sandbox (Monkey)](sandbox)
   * [Reference](reference)
 * [ITS MiServer](kgrid-test)
+* **KGrid Releases**
+  * [KOIO Release](KOIO-Release)
