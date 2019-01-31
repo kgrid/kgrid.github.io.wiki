@@ -1,4 +1,8 @@
-There are a few instances in our delivery pipeline, each stage in the sequence tests the code from a different perspective. Each successive stage becomes more production-like in its testing and provides more confidence in the code as it progresses through the pipeline.
+There are a few instances in our delivery pipeline, each stage in the sequence tests the code from 
+a different perspective. Each successive stage becomes more production-like in its testing and provides 
+more confidence in the code as it progresses through the pipeline.
+
+![](img/kgrid_instances.png)
 
 #### Integration (Chipmunk)
 The goal of the Integration environment is to combine and validate the work of the entire project team so 
