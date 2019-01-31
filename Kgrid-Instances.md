@@ -19,12 +19,13 @@ automated checks or non-automated techniques. The KGrid team will use this envir
 Further details of the Test (Hippo) instance can be found at [Test (Hippo)](https://github.com/kgrid/kgrid.github.io/wiki/test)
 
 #### Demo (Monkey)
-*COMING SOON* 
 The goal of the Demo environment is to allow the KGrid team a place to demo software to your stakeholders 
 and they can use for acceptance testing purposes.
 
+* [Library](https://monkey-library.kgrid.org/)
+* [Activator](https://monkey-activator.kgrid.org/)
 
-Further details of the Test (Hippo) instance can be found at [Sandbox (Monkey)](https://github.com/kgrid/kgrid.github.io/wiki/sandbox)
+Further details of the Test (Monkey) instance can be found at [Sandbox (Monkey)](https://github.com/kgrid/kgrid.github.io/wiki/sandbox)
 
 #### Reference
 The goal of the Reference environment is to showcase KGrid application framework and Knowledge Objects.
