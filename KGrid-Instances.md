@@ -24,12 +24,12 @@ Further details of the Test (Hippo) instance can be found at [Test (Hippo)](http
 
 #### Demo (Monkey)
 The goal of the Demo environment is to allow the KGrid team a place to demo software to your stakeholders 
-and they can use for acceptance testing purposes.
+and they can use for acceptance testing purposes. Software 
 
 * [Library](https://monkey-library.kgrid.org/)
 * [Activator](https://monkey-activator.kgrid.org/)
 
-Further details of the Test (Monkey) instance can be found at [Sandbox (Monkey)](https://github.com/kgrid/kgrid.github.io/wiki/sandbox)
+Further details of the Demo (Monkey) instance can be found at [Sandbox (Monkey)](https://github.com/kgrid/kgrid.github.io/wiki/sandbox)
 
 #### Reference (Lion)
 The goal of the Reference environment is to showcase KGrid application framework and Knowledge Objects.
