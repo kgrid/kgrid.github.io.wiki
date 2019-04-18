@@ -38,4 +38,4 @@ The goal of the Reference environment is to showcase KGrid application framework
 * [Activator](https://activator.kgrid.org/)
 
 
-Further details of the Test (Hippo) instance can be found at [Reference)](https://github.com/kgrid/kgrid.github.io/wiki/Reference)
+Further details of the Reference (Lion) instance can be found at [Reference)](https://github.com/kgrid/kgrid.github.io/wiki/Reference)
