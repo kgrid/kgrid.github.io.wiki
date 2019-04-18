@@ -11,7 +11,7 @@
   * [Chipmunk (Heroku)](integration) 
   * [Hippo (test) ](test)
   * [Monkey (demo)](sandbox)
-  * [Lion ()](reference)
+  * [Lion (reference)](reference)
   * [ITS MiServer](kgrid-test)
 * **KGrid Releases**
   * [KOIO Release](KOIO-Release)
