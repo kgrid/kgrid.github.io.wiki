@@ -8,10 +8,10 @@
   * [OSS Repos](OSS-Repos) 
 * **KGrid Instances**
   * [Overview](kgrid-instances)
-  * [Integration (Heroku)](integration) 
-  * [Test (Hippo) ](test)
-  * [Sandbox (Monkey)](sandbox)
-  * [Reference (Lion)](reference)
+  * [Chipmunk (Heroku)](integration) 
+  * [Hippo (test) ](test)
+  * [Monkey (demo)](sandbox)
+  * [Lion ()](reference)
   * [ITS MiServer](kgrid-test)
 * **KGrid Releases**
   * [KOIO Release](KOIO-Release)
