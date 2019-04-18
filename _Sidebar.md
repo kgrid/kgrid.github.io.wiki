@@ -8,7 +8,7 @@
   * [OSS Repos](OSS-Repos) 
 * **KGrid Instances**
   * [Overview](kgrid-instances)
-  * [Chipmunk (Heroku)](integration) 
+  * [Chipmunk (integration)](integration) 
   * [Hippo (test) ](test)
   * [Monkey (demo)](sandbox)
   * [Lion (reference)](reference)
