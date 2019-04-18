@@ -4,8 +4,12 @@ The goal of the Test(Hippo) environment is to allow human testers to exercise ne
 * [Library](https://hippo-library.kgrid.org/)
 
 ### Docker Environment 
-We use docker compose to create the Hippo instance. Hippo Docker Compose can be found in the [KGrid Instances repo](https://github.com/kgrid/kgrid-instances)
+We use docker compose to create the Hippo instance. Hippo Docker Compose can be found in the [KGrid Instances repo](https://github.com/kgrid/kgrid-instances/hippo)
 
 #### Create Hippo
-```docker-compose up -d --build```
+Update the Hippo environment but navigation the hippo docker-compose file and executing
+```docker-compose up -d ```
+
+#### Update Hippo Shelf
+```hippoupdate.sh``` script loads the shelf on library and activator.
 
