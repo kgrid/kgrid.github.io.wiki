@@ -1,6 +1,6 @@
-There are a few instances in our delivery pipeline, each stage in the sequence tests the code from 
+KGrid has several instances in our delivery pipeline, each stage in the sequence tests the code from 
 a different perspective. Each successive stage becomes more production-like in its testing and provides 
-more confidence in the code as it progresses through the pipeline.
+more confidence in the code as it progresses through the pipeline.  Details on the instances can be found in the [instances repository](https://github.com/kgrid/kgrid-instances)
 
 ![](img/kgrid_instances.png)
 
@@ -11,7 +11,6 @@ it can be tested before being promoted to the Testing Environment. The Integrati
 * [Library](https://kgrid-library.herokuapp.com/)
 * [Activator](https://kgrid-activator.herokuapp.com)
 
-Further details of the Test (Hippo) instance can be found at [Integration (Heroku)](https://github.com/kgrid/kgrid.github.io/wiki/test)
 
 #### Test (Hippo)
 The goal of the Test test environment is to allow human testers to exercise new and changed code via either 
@@ -36,6 +35,5 @@ The goal of the Reference environment is to showcase KGrid application framework
 
 * [Library](https://library.kgrid.org/)
 * [Activator](https://activator.kgrid.org/)
-
 
 Further details of the Reference (Lion) instance can be found at [Reference)](https://github.com/kgrid/kgrid.github.io/wiki/Reference)
