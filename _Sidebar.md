@@ -13,5 +13,6 @@
   * [Monkey (demo)](sandbox)
   * [Lion (reference)](reference)
   * [ITS MiServer](kgrid-test)
-* **KGrid Releases**
-  * [KOIO Release](KOIO-Release)
+* **KGrid Pipeline**
+  * [Release](KOIO-Release)
+  * [Deploy](Deploy)
