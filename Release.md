@@ -9,7 +9,7 @@ This CLI will help you trigger a Release of the KGrid components.
 
 ## Release CLI 
 
-This [Release CLI](https://github.com/kgrid/kgrid-release-cli) will help you trigger a Release of the KGrtn components. The CLI handles Shared Components, KGrid Applications, Knowledge Objects.  The CLI triggers release process defined in the component.
+This [Release CLI](https://github.com/kgrid/kgrid-release-cli) will help you trigger a Release of the KGrid components. The CLI handles Shared Components, KGrid Applications, Knowledge Objects.  The CLI triggers release process defined in the component.
 
 ## Circle CI
 
