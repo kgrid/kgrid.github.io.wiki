@@ -14,5 +14,5 @@
   * [Lion (reference)](reference)
   * [ITS MiServer](kgrid-test)
 * **Pipeline**
-  * [Release](KOIO-Release)
-  * [Deploy](Deploy)
+  * [Release](release)
+  * [Deploy](deploy)
