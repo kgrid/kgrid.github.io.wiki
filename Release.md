@@ -1,6 +1,6 @@
 The release of code can be performed via [Circle CI](https://circleci.com/gh/kgrid).  Using [Circle CI](https://circleci.com/gh/kgrid)'s API we trigger a job and pass information to the job about the release.  The [Circle CI](https://circleci.com/gh/kgrid) job configuration handles the release based on the parameters passed.
 
-We have Three types of Releases, 
+We have three types of Releases, 
 - *Shared Java Components* - [Shelf](#shelf), [Adapters](#adapters) are released to maven central and used by [Activator](#activator) and [Library](#library) applications.  
 - *KGrid Applications* [Activator](#activator) and [Library](#library) are applications the are deployed to servers and released as GitHub Releases.
 - *Knowledge Objects* -  we release KO collections in the same way we release other components. We create tags and releases in GitHub.  [Example Collection](https://github.com/kgrid-objects/example-collection/releases), [IPP Collection/](https://github.com/kgrid-objects/ipp-collection/releases), [CPIC Collection](https://github.com/kgrid-objects/cpic-collection/releases), etc
