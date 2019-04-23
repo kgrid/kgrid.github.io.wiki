@@ -10,8 +10,6 @@ KGrid utilizes Docker to create instances of KGrid.  Further details of the KGri
 
 ## KGrid Instances
 Details about the instances can be found at [KGrid Instances](https://kgrid.org/getting-started/core-developers/)
-* [KGrid Hippo Instance](https://github.com/kgrid/kgrid.github.io/wiki/test)
-* [KGrid Monkey Instance](https://github.com/kgrid/kgrid.github.io/wiki/sandbox)
 
 ## Fcrepo4 Docker
 We use docker instances for Fcrepo4
