@@ -13,7 +13,7 @@ This [Release CLI](https://github.com/kgrid/kgrid-release-cli) will help you tri
 
 ## Circle CI
 
-Here is an example of a release script executed on circleic. Normal builds are trigger by pushes of code and the Release triggered by the API passing in in the build_parameters call.
+Here is an example of a release script executed on [circle ci](https://github.com/kgrid/kgrid.github.io/wiki/Circle-CI). Normal builds are trigger by pushes of code and the Release triggered by the API passing in in the build_parameters call.
 
 ## Release Requirements
 
