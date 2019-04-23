@@ -68,12 +68,7 @@ To make sure everything is ready to be released (no snapshots etc), you can run 
 
 Run _mvn release:clean_ after to tidy up the mess prepare makes
 
-**No CircleCi build** 
 
-The prepare resets in two commits.  No need for CircleCi to build these commits, we can tell CircleCi to skipp this 
-builds but having the commit comment contain _[skip ci]
-
-```-DscmCommentPrefix="Release [skip ci] "```
 
 
 
