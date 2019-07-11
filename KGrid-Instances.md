@@ -14,7 +14,7 @@ it can be tested before being promoted to the Testing Environment. The Integrati
 
 #### Test (Hippo)
 The goal of the Test test environment is to allow human testers to exercise new and changed code via either 
-automated checks or non-automated techniques. The KGrid team will use this environment for acceptance testing purposes. Hippo Test environment is hosted on UMich ITS server uses docker container architecture.
+automated checks or non-automated techniques. The KGrid team will use this environment for acceptance testing purposes. Hippo Test environment is hosted on [UMich ITS server](https://github.com/kgrid/kgrid.github.io/wiki/kgrid-test) uses docker container architecture.
 
 * [Library](https://hippo-library.kgrid.org/)
 * [Activator](https://hippo-activator.kgrid.org/)
@@ -23,7 +23,7 @@ Further details of the Test (Hippo) instance can be found at [Test (Hippo)](http
 
 #### Demo (Monkey)
 The goal of the Demo environment is to allow the KGrid team a place to demo software to your stakeholders 
-and they can use for acceptance testing purposes. Software 
+and they can use for acceptance testing purposes. Monkey is hosted on [UMich ITS server](https://github.com/kgrid/kgrid.github.io/wiki/kgrid-test) uses docker container architecture. 
 
 * [Library](https://monkey-library.kgrid.org/)
 * [Activator](https://monkey-activator.kgrid.org/)
@@ -31,7 +31,7 @@ and they can use for acceptance testing purposes. Software
 Further details of the Demo (Monkey) instance can be found at [Sandbox (Monkey)](https://github.com/kgrid/kgrid.github.io/wiki/sandbox)
 
 #### Reference (Lion)
-The goal of the Reference environment is to showcase KGrid application framework and Knowledge Objects.
+The goal of the Reference environment is to showcase KGrid application framework and Knowledge Objects. Lion is hosted on [UMich ITS server](https://github.com/kgrid/kgrid.github.io/wiki/kgrid-test) uses docker container architecture.
 
 * [Library](https://library.kgrid.org/)
 * [Activator](https://activator.kgrid.org/)
