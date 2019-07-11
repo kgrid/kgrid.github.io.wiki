@@ -7,4 +7,4 @@ The goal of the Reference environment is to showcase. Lion is hosted on [UMich I
 We use docker compose to create the Lion instance. Lion Docker Compose can be found in the [KGrid Instances repo](https://github.com/kgrid/kgrid-instances)
 
 #### Create Lion
-```docker-compose up -d --build```
+```docker-compose up -d ```
