@@ -8,4 +8,4 @@ and they can use for acceptance testing purposes. Monkey is hosted on [UMich ITS
 We use docker compose to create the Monkey instance. Monkey Docker Compose can be found in the [KGrid Instances repo](https://github.com/kgrid/kgrid-instances)
 
 #### Create Hippo
-```docker-compose up -d --build```
+```docker-compose up -d```
