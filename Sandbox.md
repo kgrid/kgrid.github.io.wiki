@@ -7,5 +7,8 @@ and they can use for acceptance testing purposes. Monkey is hosted on [UMich ITS
 ### Docker Environment 
 We use docker compose to create the Monkey instance. Monkey Docker Compose can be found in the [KGrid Instances repo](https://github.com/kgrid/kgrid-instances)
 
-#### Create Hippo
+#### Create Monkey
 ```docker-compose up -d```
+
+#### Update Monkey Shelf
+```shelfupdate.sh``` script loads the shelf on library and activator.
