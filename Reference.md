@@ -8,3 +8,6 @@ We use docker compose to create the Lion instance. Lion Docker Compose can be fo
 
 #### Create Lion
 ```docker-compose up -d ```
+
+#### Update Lion Shelf
+```shelfupdate.sh``` script loads the shelf on library and activator.
