@@ -16,3 +16,5 @@
 * **Pipeline**
   * [Release](release)
   * [Deploy](deploy)
+  * [Smoke Test](smoke)
+
