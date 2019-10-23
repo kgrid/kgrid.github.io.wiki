@@ -9,37 +9,18 @@ This CLI will help you trigger a Release of the KGrid components.
 
 ## Release CLI 
 
-This [Release CLI](https://github.com/kgrid/kgrid-release-cli) will help you trigger a Release of the KGrid components. The CLI handles Shared Components, KGrid Applications, Knowledge Objects.  The CLI triggers release process defined in the component.
+This [Release CLI](https://github.com/kgrid/kgrid-release-cli) will help you trigger a Release of the KGrid components. The CLI handles Shared Components, KGrid Applications, Knowledge Objects.  
+
+[Release CLI](https://github.com/kgrid/kgrid-release-cli) uses the CircleCI API to trigger a job with some added build parameters
+1. Triggers CircleCI job (each component has a special release step in their CircleCI script)
+     1. build test
+     1. create github release
+1. if Shared Component deploy to maven
+1. if KGrid Application create docker image
 
 ## Circle CI
 
 Here is an example of a release script executed on [circle ci](https://github.com/kgrid/kgrid.github.io/wiki/Circle-CI). Normal builds are trigger by pushes of code and the Release triggered by the API passing in in the build_parameters call.
-
-## Release Requirements
-
- * **Tagging** - Given a version number MAJOR.MINOR.PATCH, increment the:
-
-    * MAJOR version when you make incompatible API changes,
-    * MINOR version when you add functionality in a backwards-compatible manner, and
-    * PATCH version when you make backwards-compatible bug fixes.
-
-    See [Semantic Versioning](https://semver.org/)
-
- *  **Release Title**  Activator 1.0.9 for example
-
- *  **Release Description**  short description of the changes in this release following this format
-      > #### Component Name #.#.# 
-      >
-      >  Improvements
-      >
-      >  Bug Fixes
-      >
-      >  Upgrade Steps
-      >
-      >  Breaking Changes
-      >
-      >  Other Changes
-
 
 
 ##### NOTE Object Releases
