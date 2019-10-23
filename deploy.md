@@ -1,8 +1,11 @@
 # Deployment 
 
+We deploy the KGrid Library and Activator applications as docker images.  They run on [KGrid-ITS-Server](https://github.com/kgrid/kgrid-config/wiki/KGrid-ITS-Server).  Each of the instance us defined in [KGrid- Instances](https://github.com/kgrid/kgrid-instances).  The deploy process is 
 
-We have three types of deployments, 
-- **Shared Java Components** - [Shelf](#shelf), [Adapters](#adapters) are released to [maven central](https://github.com/kgrid/kgrid.github.io/wiki/OSS-Repos) during the release process.  
-- **KGrid Applications** [Activator](#activator) and [Library](#library) are released to GitHub and a Docker image of that release is created and published to Docker Hub.  More information [Docker KGrid(https://github.com/kgrid/kgrid.github.io/wiki/docker).  Once the images are in place we update the docker compose files for the particular instance. See [KGrid Instances](https://github.com/kgrid/kgrid-instances).
+1. create docker image via release process
+1. update docker compose file the defines an instance( hippo, monkey or lion)
+1. run docker compose up to start new instance with the new images on the [KGrid-ITS-Server](https://github.com/kgrid/kgrid-config/wiki/KGrid-ITS-Server)
 
-- **Knowledge Objects** -  we release KO collections in the same way we release other components. We create tags and releases in GitHub.  [Example Collection](https://github.com/kgrid-objects/example-collection/releases), [IPP Collection/](https://github.com/kgrid-objects/ipp-collection/releases), [CPIC Collection](https://github.com/kgrid-objects/cpic-collection/releases), etc
+Further details on the deploy process are defined in the README in the [KGrid- Instances](https://github.com/kgrid/kgrid-instances) repository.
+
+##### Note [Chipmunk](https://github.com/kgrid/kgrid.github.io/wiki/integration) is a heroku instance for KGrid Library and Activator.  It is deployed via the CircleCi jobs for each push to the github repositories. 
