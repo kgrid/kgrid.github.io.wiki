@@ -18,18 +18,13 @@ This [Release CLI](https://github.com/kgrid/kgrid-release-cli) will help you tri
 1. if Shared Component deploy to maven
 1. if KGrid Application create docker image
 
-## Circle CI
-
-Here is an example of a release script executed on [circle ci](https://github.com/kgrid/kgrid.github.io/wiki/Circle-CI). Normal builds are trigger by pushes of code and the Release triggered by the API passing in in the build_parameters call.
-
-
 ##### NOTE Object Releases
 Currently we release our objects as a zip of all of the KOs. Each ko project should have a _package_ 
 script zips up the ko objects into a zip file.  Heroku and ITS Demo/Test servers have scripts that
-pull all of the ko zip files from the projects and uses them to create a shelf. See ITS 
-[create shelf](https://github.com/kgrid/kgrid-config/blob/master/kgrid-test/create_shelf.sh) or 
+pull all of the ko zip files from the projects and uses them to create a shelf. See KGrid Instance Lion
+[create shelf](https://github.com/kgrid/kgrid-instances/blob/master/lion/shelfupdate.sh) or 
 the script used for the heroku 
-[create shelf](https://github.com/kgrid/kgrid-activator/blob/master/.circleci/create_shelf.sh) exeucted during the circleci builds. 
+[create shelf](https://github.com/kgrid/kgrid-activator/blob/master/.circleci/create_shelf.sh) exeucted during the circleci builds.
 
 ## Good To Know
 
